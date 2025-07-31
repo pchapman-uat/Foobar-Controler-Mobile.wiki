@@ -12,5 +12,19 @@
 ## Can I modify this app?
 ✔️ - Absolutely! This app is fully free to use and open-sourced; you are more than welcome to fork the source code and make any modifications you wish! **Please read the [LICENSE](https://github.com/pchapman-uat/Foobar-Controler-Mobile?tab=Apache-2.0-1-ov-file#) before modifying this project**
 
+## Is this application safe?
+✔️ - Yes, this application itself is intended to be safe; however, there could be exploits I am unaware of. If you discover an exploit or security vulnerability, please create a report in the GitHub here: https://github.com/pchapman-uat/Foobar-Controler-Mobile/security/advisories
+
+## Why do I have to enable "Install from Unknown Sources"?
+❕ - Due to this app not being published on the Google Play Store at the moment, to install the application, you need to allow your phone to install applications from an unknown source, in this case, GitHub / Files Manager. You can simply disable this feature once it is installed
+> [!NOTE] 
+> Note: If this application is published to the Google Play Store, you will no longer need to enable this setting.
+
+## Why do I have to disable Auto Blocker? 
+❕ - Auto Blocker by default blocks installing from unknown sources, as well as USB traffic. Because of this, it needs to be disabled before installing. Once the application has been installed, you can reenable this setting. 
+
+> [!NOTE] 
+> If this application is published to the Google Play Store, you will no longer need to disable this setting.
+
 ## What is SIP?
-❕- SIP, also known as Student Innovation Project, is the [University of Advancing Technology's (UAT)](https://www.uat.edu) equivalent of a Master's Thesis. Preston Chapman will be graduating with a double bachelor's in [Advancing Computer Science](https://www.uat.edu/media/UAT_Catalog_2025_v_6.pdf#page=21) and [Network Engineering](https://www.uat.edu/media/UAT_Catalog_2025_v_6.pdf#page=30). For more information about the SIP, please visit <https://www.uat.edu/student-innovation-projects>
+❕ - SIP, also known as the Student Innovation Project, is the [University of Advancing Technology's (UAT)](https://www.uat.edu) equivalent of a Master's Thesis. Preston Chapman will be graduating with a double bachelor's in [Advancing Computer Science](https://www.uat.edu/media/UAT_Catalog_2025_v_6.pdf#page=21) and [Network Engineering](https://www.uat.edu/media/UAT_Catalog_2025_v_6.pdf#page=30). For more information about the SIP, please visit <https://www.uat.edu/student-innovation-projects>
