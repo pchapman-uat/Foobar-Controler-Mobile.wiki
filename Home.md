@@ -1,4 +1,4 @@
-## Welcome to the Foobar Controler Mobile Wiki!
+## Welcome to the Foobar Controller Mobile Wiki!
 
 > [!WARNING]
 > This project is still in early testing and is not ready for release. Information in this Wiki may be incorrect/outdated
