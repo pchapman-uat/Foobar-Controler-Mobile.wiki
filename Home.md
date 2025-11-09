@@ -13,10 +13,19 @@ Information in the README and LICENSE may not properly reflect the above at the 
 
 ## Version Support
 
-| App Version                                                                 | Foobar2000 Version | DeaDBeeF Version | Beefweb API Version |
-|-----------------------------------------------------------------------------|--------------------|------------------|---------------------|
-| [v0.2.0-alpha.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.2.0-alpha.1) | v2.24.6            | Unknown          | v0.10               |
-| [v0.1.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.1.0)         | v2.24.6            | Unknown          | v0.10               |
-| [v0.0.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.0.1)         | v2.24.6            | Unknown          | v0.10               |
+| App Version                                                                 | Status | Foobar2000 Version | DeaDBeeF Version | Beefweb API Version |
+|-----------------------------------------------------------------------------|--------|--------------------|------------------|---------------------|
+| [v0.3.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.1) | Stable | v2.24.5 | Unknown | v0.10 |
+| [v0.3.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.0) | Obsolete<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
+| [v0.3.0-alpha.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.0-alpha.1) | Testing<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
+| [v0.2.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.2.0) | Stable<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
+| [v0.2.0-alpha.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.2.0-alpha.1) | Testing<sup>[1]</sup> | v2.24.6 | Unknown | v0.10 |
+| [v0.1.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.1.0) | Stable<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
+| [v0.0.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.0.1) | Testing<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
 
+1. Due to a vulnerability found in v0.3.0, all prior releases are also at risk, but are considered stable prior to v0.3.0. Please use v0.3.1 or newer
 
+### Status
+- Stable: Release is safe to use
+- Testing: Release is considered unstable, but is functional. Bugs may occur
+- Obsolete: Release is outdated and should not be used whatsoever. The release may be fully unusable, or have a major security risk. 
