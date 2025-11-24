@@ -1,11 +1,12 @@
-
 # Table of Contents
-- [Requirments](#Requirments)
+
+- [Requirements](#Requirements)
 - [Guide](#Guide)
-    - [Foobar Setup](#Foobar-Setup)
-    - [Beefweb Setup](#Beefweb-Setup)
-    - [Application Setup](#Application-Setup)
-# Requirments
+  - [Foobar Setup](#Foobar-Setup)
+  - [Beefweb Setup](#Beefweb-Setup)
+  - [Application Setup](#Application-Setup)
+
+# Requirements
 
 - [Foobar2000](https://www.foobar2000.org/)
 - [Latest APK](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases) (Downloaded from project GitHub)
@@ -21,35 +22,38 @@
 2. Run the installation of Foobar2000, either a full installation or a portable one; both will work. (Portable was used for testing)
 
 ## Beefweb Setup
+
 1. Download the latest version of the [BeefWeb fb2k-component](https://github.com/hyperblast/beefweb/releases) (Version 0.10 was used for testing)
 2. Open Foobar2000, choose file, then preferences (or `ctrl+p`), press the install component button. Once pressed, choose the BeefWeb component and install it. Foobar2000 will require a restart
 3. After a restart, go to the preferences, then tools, then Beefweb Remote Control. Set the following settings:
-    - Port: `8880` (This can not be changed at the moment)
-    - Allow remote connections: ☑
-    - Music Directories: Add all directories
-    - Require Authentication: ☐ (Authentication is supported in v0.2.0 and newer)
+   - Port: `8880` (This can not be changed at the moment)
+   - Allow remote connections: ☑
+   - Music Directories: Add all directories
+   - Require Authentication: ☐ (Authentication is supported in v0.2.0 and newer)
 4. Go to Tools → Beefweb Remote Control → Permissions and enable the following:
-    - Changing Playlists: ☑
-    - Changing Output Device: ☐ (Not supported in v0.1.0, enabling will not break)
-    - Changing Default Web Interface: ☐ (Not supported in v0.1.0, enabling will not break)
+   - Changing Playlists: ☑
+   - Changing Output Device: ☐ (Not supported in v0.1.0, enabling will not break)
+   - Changing Default Web Interface: ☐ (Not supported in v0.1.0, enabling will not break)
 5. Open you foobar2000 application directory (such as `%APPDATA%\foobar2000-v2`), then navigate to profile → beefweb
 6. Create a new file called `config.json`
-    - Note: Do NOT put the `config.json` inside `clientconfig`, as this will not work. (as of Beefweb v0.10)
+   - Note: Do NOT put the `config.json` inside `clientconfig`, as this will not work. (as of Beefweb v0.10)
 7. Open `config.json` in a text editor and add the following:
+
 ```json
 {
-    "responseHeaders": {
-        "Access-Control-Allow-Origin": "*"
-    }
+  "responseHeaders": {
+    "Access-Control-Allow-Origin": "*"
+  }
 }
-
 ```
+
 > [!CAUTION]
-> By doing this it will allow *any* device from *any* source to control foobar2000. If you are using one device with a static IP, change the "*" to the IP of the device. For more information, please see the https://github.com/hyperblast/beefweb/blob/master/docs/advanced-config.md
+> By doing this it will allow _any_ device from _any_ source to control foobar2000. If you are using one device with a static IP, change the "\*" to the IP of the device. For more information, please see the https://github.com/hyperblast/beefweb/blob/master/docs/advanced-config.md
 
 ## Application Setup
+
 1. Download the latest APK from [Releases](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases) on this GitHub
-2. Open the file (such as with the Files app). The app will need to have permission to install other apps (it is recommended **NOT* to give your browser this permission, do it only with a trusted app). You may get a notice that Auto Blocker prevents you from installing the app; this is expected as of v0.1.0. The app is unsigned, so some devices (Such as a Galaxy) will block the installation. Disable Auto Blocker, install it, then enable it again. 
+2. Open the file (such as with the Files app). The app will need to have permission to install other apps (it is recommended \*_NOT_ to give your browser this permission, do it only with a trusted app). You may get a notice that Auto Blocker prevents you from installing the app; this is expected as of v0.1.0. The app is unsigned, so some devices (Such as a Galaxy) will block the installation. Disable Auto Blocker, install it, then enable it again.
 3. Once opened, it should prompt you to install/update. If it says the update failed, make sure the older version is uninstalled and try again.
 4. Open the application
 5. Make sure your phone and computer are on the same network
