@@ -15,7 +15,7 @@ Information in the README and LICENSE may not properly reflect the above at the 
 
 | App Version                                                                 | Status | Foobar2000 Version | DeaDBeeF Version | Beefweb API Version |
 |-----------------------------------------------------------------------------|--------|--------------------|------------------|---------------------|
-| [v0.4.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.4.0) | Stable | v2.25.5 | Unknown | v0.10 |
+| [v0.4.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.4.0) | Stable | v2.25.5 | v1.9.6 | v0.10 |
 | [v0.3.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.1) | Stable | v2.24.5 | Unknown | v0.10 |
 | [v0.3.0](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.0) | Obsolete<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
 | [v0.3.0-alpha.1](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases/tag/v0.3.0-alpha.1) | Testing<sup>[1]</sup> | v2.24.5 | Unknown | v0.10 |
