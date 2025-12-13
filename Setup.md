@@ -9,7 +9,7 @@
 # Requirements
 
 - [Foobar2000](https://www.foobar2000.org/)
-- [Latest APK](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases) (Downloaded from project GitHub)
+- [Latest APK](https://github.com/pchapman-uat/AstroTune/releases) (Downloaded from project GitHub)
 - [BeefWeb fb2k-component](https://github.com/hyperblast/beefweb/releases) (Downloaded from [hyperblast's](https://github.com/hyperblast) GitHub)
 - Android Phone
 - Install from unknown sources must be enabled
@@ -52,7 +52,7 @@
 
 ## Application Setup
 
-1. Download the latest APK from [Releases](https://github.com/pchapman-uat/Foobar-Controler-Mobile/releases) on this GitHub
+1. Download the latest APK from [Releases](https://github.com/pchapman-uat/AstroTune/releases) on this GitHub
 2. Open the file (such as with the Files app). The app will need to have permission to install other apps (it is recommended \*_NOT_ to give your browser this permission, do it only with a trusted app). You may get a notice that Auto Blocker prevents you from installing the app; this is expected as of v0.1.0. The app is unsigned, so some devices (Such as a Galaxy) will block the installation. Disable Auto Blocker, install it, then enable it again.
 3. Once opened, it should prompt you to install/update. If it says the update failed, make sure the older version is uninstalled and try again.
 4. Open the application
