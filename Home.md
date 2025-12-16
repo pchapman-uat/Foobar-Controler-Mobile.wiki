@@ -1,8 +1,5 @@
 ## Welcome to the AstroTune Wiki!
 
-> [!WARNING]
-> This project is still in early testing and is not ready for release. Information in this Wiki may be incorrect/outdated
-
 AstroTune is an app that uses the [BeefWeb API](https://github.com/hyperblast/beefweb) to allow users to control Foobar2000 remotely.
 
 This project was created for Preston Chapman's Student Innovation Project (SIP) at the University of Advancing Technology (UAT). The SIP is UAT's equivalent of a master’s thesis; all students graduating with a bachelor's degree are required to innovate and create a product. For more information, view https://www.uat.edu/student-innovation-projects.
@@ -15,6 +12,7 @@ Information in the README and LICENSE may not properly reflect the above at the 
 
 | App Version                                                                             | Status                 | Foobar2000 Version          | DeaDBeeF Version | Beefweb API Version |
 | --------------------------------------------------------------------------------------- | ---------------------- | --------------------------- | ---------------- | ------------------- |
+| [v1.0.0](https://github.com/pchapman-uat/AstroTune/releases/tag/v1.0.0)                 | Stable                 | v2.25.5 v2.26 <sup>[1]<sup> | v1.9.6           | v0.10               |
 | [v0.5.0](https://github.com/pchapman-uat/AstroTune/releases/tag/v0.5.0)                 | Stable                 | v2.25.5 v2.26 <sup>[1]<sup> | v1.9.6           | v0.10               |
 | [v0.4.0](https://github.com/pchapman-uat/AstroTune/releases/tag/v0.4.0)                 | Stable                 | v2.25.5                     | v1.9.6           | v0.10               |
 | [v0.3.1](https://github.com/pchapman-uat/AstroTune/releases/tag/v0.3.1)                 | Stable                 | v2.24.5                     | Unknown          | v0.10               |
